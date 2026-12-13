@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 550.46 749.78">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #5f4b3c;
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" width="550.46" height="749.78"/>
+    </clipPath>
+  </defs>
+  <g class="cls-3">
+    <g>
+      <g>
+        <g>
+          <rect class="cls-2" x="515.4" y="197.51" width="63.92" height="63.92" transform="translate(-1.08 2.58) rotate(-.27)"/>
+          <rect class="cls-2" x="467.35" y="167.78" width="70.88" height="34.95" transform="translate(17.33 412.08) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="350.91" y="34.56" width="63.92" height="63.92" transform="translate(-.31 1.81) rotate(-.27)"/>
+          <rect class="cls-2" x="391.99" y="93.26" width="70.88" height="34.95" transform="translate(47.95 336.47) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="514.58" y="33.79" width="63.92" height="63.92" transform="translate(-.3 2.58) rotate(-.27)"/>
+          <rect class="cls-2" x="484.85" y="74.88" width="34.95" height="70.88" transform="translate(70.43 389.55) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="351.75" y="198.17" width="63.92" height="63.92" transform="translate(-1.08 1.81) rotate(-.27)"/>
+          <rect class="cls-2" x="410.45" y="150.12" width="34.95" height="70.88" transform="translate(-5.06 358.98) rotate(-45.27)"/>
+        </g>
+      </g>
+      <g>
+        <g>
+          <rect class="cls-2" x="259.96" y="403.63" width="63.92" height="63.92" transform="translate(-2.05 1.38) rotate(-.27)"/>
+          <rect class="cls-2" x="301.04" y="462.33" width="70.88" height="34.95" transform="translate(-241.19 381.18) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="145.28" y="290.02" width="63.92" height="63.92" transform="translate(-1.52 .84) rotate(-.27)"/>
+          <rect class="cls-2" x="97.23" y="260.3" width="70.88" height="34.95" transform="translate(-158.03 176.54) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="259.38" y="289.48" width="63.92" height="63.92" transform="translate(-1.51 1.38) rotate(-.27)"/>
+          <rect class="cls-2" x="318.08" y="241.44" width="34.95" height="70.88" transform="translate(-97.3 320.41) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="145.88" y="404.05" width="63.92" height="63.92" transform="translate(-2.05 .84) rotate(-.27)"/>
+          <rect class="cls-2" x="116.16" y="445.14" width="34.95" height="70.88" transform="translate(-301.83 237.3) rotate(-45.27)"/>
+        </g>
+        <rect class="cls-2" x="209.5" y="353.77" width="50.12" height="50.12" transform="translate(-199.65 278.86) rotate(-45.27)"/>
+      </g>
+      <g>
+        <g>
+          <rect class="cls-2" x="515.14" y="663.37" width="63.92" height="63.92" transform="translate(-3.27 2.59) rotate(-.27)"/>
+          <rect class="cls-2" x="467.09" y="633.65" width="70.88" height="34.95" transform="translate(-313.71 549.9) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="350.65" y="500.43" width="63.92" height="63.92" transform="translate(-2.51 1.81) rotate(-.27)"/>
+          <rect class="cls-2" x="391.74" y="559.13" width="70.88" height="34.95" transform="translate(-283.09 474.29) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="514.32" y="499.66" width="63.92" height="63.92" transform="translate(-2.5 2.58) rotate(-.27)"/>
+          <rect class="cls-2" x="484.59" y="540.74" width="34.95" height="70.88" transform="translate(-260.61 527.37) rotate(-45.27)"/>
+        </g>
+        <g>
+          <rect class="cls-2" x="351.49" y="664.03" width="63.92" height="63.92" transform="translate(-3.28 1.82) rotate(-.27)"/>
+          <rect class="cls-2" x="410.19" y="615.99" width="34.95" height="70.88" transform="translate(-336.11 496.8) rotate(-45.27)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

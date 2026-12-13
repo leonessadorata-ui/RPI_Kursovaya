@@ -1,0 +1,49 @@
+@import "tailwindcss";
+html {
+  scroll-behavior: smooth;
+}
+/* Подключение шрифтов Cygre */
+@font-face {
+  font-family: 'Cygre';
+  src: url('./assets/fonts/Cygre-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cygre';
+  src: url('./assets/fonts/Cygre-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cygre';
+  src: url('./assets/fonts/Cygre-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cygre';
+  src: url('./assets/fonts/Cygre-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@theme {
+  /* Основные цвета фона и текста */
+  --color-brand-cream: #EAE7DC;
+  --color-brand-beige: #D1CCBD;
+  --color-brand-taupe: #A39383;
+  --color-brand-brown: #5F4B3C;
+  --color-brand-black: #000000;
+
+  /* Акцентные цвета */
+  --color-brand-red: #BF2E21;
+  --color-brand-burgundy: #911913;
+  --color-brand-orange: #BF5B1F;
+  --color-brand-green: #004A3B;
+  --color-brand-teal: #5E7775;
+  --color-brand-white: #FFFFFF;
+
+  /* Установка Cygre как основного шрифта */
+  --font-sans: "Cygre", ui-sans-serif, system-ui, sans-serif;
+}
